@@ -29,57 +29,45 @@ There has been a few known limitations
 5. System properties and user defined key-value pairs are mangled together. Newly added system properties have the risk of conflicting with existing user code.
 
 #### What can we benefit from proposed changes?
- 
-* Provides out-of-the-box metrics for broker and proxy. No need to deploy any other component.
-* Adapt to community observability standard.
-* More metrics and more accuracy.
+
+* All issues listed in the previous section will be fundamentally resolved.
+
 ## Goals
 ### What problem is this proposal designed to solve?
-* Redesign metrics. Embrace OpenTelemetry specification and community.
-* Implement a metrics architecture for RocketMQ modules, such as broker, proxy, etc.
-* Support pull (by Prometheus) and push (to OpenTelemetry collector) mode to get metrics data.
-* Maintain compatibility. Users who use rocketmq-exporter could seamlessly migrate to the new metrics system.
+* See the previous section, problems stated will be solved.
 ## Non-Goals
 ### What problem is this proposal NOT designed to solve?
-The goal of this RIP only involves metrics. Tracing and logging are out of scope.
+N/A
+
 ### Are there any limits of this proposal?
 Nothing specific.
 ## Changes
 ### Architecture
-This RIP will not involve too many architectural changes. It implements a metrics manager like BrokerStatsManger to collect and export metrics. The metrics manager provides two ways to export metrics: pull or push. 
 
-Pull mode is designed to be compatible with Prometheus. Typical, in the K8S deployment environment, Prometheus can directly pull metrics data from the endpoint provided by broker. There is no need to deploy additional components.
+1. Current data layout is named v1. Brokers will, by default, assumes that client SDKs support v1.
+2. When messages stored in v2 format are to deliver to SDKs with v1 capability, they would be reflowed in v1 format.
+3. On connection, new SDKs would sync its capabilities to brokers, such that brokers may deliver messages in v2 format directly.
+4. Serialization and deserialization of v2 are supposed to be almost zero overhead. Overall, its format are as follows. ![V2 Format](assets/DataLayout_overall-v2.drawio.png)
+5. [FlatBuffers](https://google.github.io/flatbuffers/) is targeted for message header serialization and deserialization because 1) it has well supports among popular programming languages; 2) its IDL is backward and forward compatible when adding/removing fields; 3) its extremely [good performance](https://google.github.io/flatbuffers/flatbuffers_benchmarks.html)
 
-![image](https://user-images.githubusercontent.com/19537356/192496946-b32f869d-bd68-4641-8bca-61b33675738e.png)
 
-Push mode is recommended by OpenTelemetry, which means it needs to deploy a collector to transfer metrics data.
-
-![image](https://user-images.githubusercontent.com/19537356/192497003-fc259497-eabc-4872-868e-f7629d9ec72a.png)
-
-This RIP does not discuss the metrics specification details, which will be addressed in further issues.
 ### Interface Design/Change
 
-* Method signature changes -- Nothing specific.
-* Method behavior changes -- Nothing specific.
-* CLI command changes -- Nothing specific.
-* Log format or content changes -- Nothing specific.
+There is no API/interface change involved.
+
 ### Compatibility, Deprecation, and Migration Plan
-Some users are now using rocketmq-exporter. New metrics require compatibility with current usage. And the control panel, such as Prometheus, is not necessarily deployed under the same network as broker. So It is also meaningful to design a proxy mode of rocketmq-exporter to access new metrics data.
 
-We could implement an OpenTelemetry collector in rocketmq-exporter: Broker export metrics data to rocketmq-exporter, and rocketmq-exporter provide a new endpoint for Prometheus access.
-
-![image](https://user-images.githubusercontent.com/19537356/192503154-b618b33f-3e92-43b7-821c-3d8fefd1e408.png)
+Compatibility is kept in mind by design. Future new SDK would enjoy all benefits while released client SDKs would still be supported as before.
 
 ### Implementation Outline
 We split this proposal into several tasks:
-* Task1: Define the specification of metric.
-* Task2: Implement metrics collector and exporter framework in broker and proxy.
-* Task3: Develop metrics for broker and proxy.
-* Task4: Backport new metrics to rocketmq-exporter.
-* Task5: Other ecosystem work, like document, Grafana dashboard template, etc.
+* Task1: Implement client capability sync on connection.
+* Task2: Discuss v2 data layout, message header IDL.
+* Task3: Store message in v2. Deliver messages according to client capabilities;
+* Task4: Release remoting-based client SDK that support v2 data layout.
 
 ## Rejected Alternatives
 
-Keep the status quo, and continue to use rocketmq-exporter.
+Keep the status quo, and continue with mentioned blockers.
 
 ### How do alternatives solve the issue you proposed?
