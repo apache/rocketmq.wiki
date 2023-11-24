@@ -76,5 +76,5 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-64| [Heartbeat Optimization](https://docs.google.com/document/d/174p0N7yDX0p_jvaujwHGFsZ410FKbq3vqGT1RUUyV1c/edit)|Yes|active|yes|
 |RIP-65| [Tiered Storage Optimization](https://github.com/apache/rocketmq/wiki/RIP-65-Tiered-Storage-Optimization)|Yes|active|no|
 |RIP-66| [Support KV(Rocksdb) Storage](https://github.com/apache/rocketmq/wiki/RIP-66-Support-KV(Rocksdb)-Storage)|Yes|active|no|
-|RIP-67| [jRaft-Controller Implemention](https://docs.google.com/document/d/1mpzTv1vnWxQwPGsHj6Ng2fK9aL9f6MZFw7ZgvW5284o/edit#heading=h.nwczedg8v2na)|Yes|active|no|
+|RIP-67| [jRaft-Controller Implemention](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9067-jRaft%E2%80%90Controller-Implemention)|Yes|active|no|
 |RIP-68| [RocketMQ ACL 2.0](https://github.com/apache/rocketmq/issues/7560)| Discussing |active|no|
