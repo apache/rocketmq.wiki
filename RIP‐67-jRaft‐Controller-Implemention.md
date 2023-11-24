@@ -5,7 +5,7 @@
 - Mailing List discussion: dev@rocketmq.apache.org
 - Pull Request: https://github.com/apache/rocketmq/pull/7301
 - Released: <relased_version>
-- Google docs: https://docs.google.com/document/d/1mpzTv1vnWxQwPGsHj6Ng2fK9aL9f6MZFw7ZgvW5284o/edit
+- Google doc: https://docs.google.com/document/d/1mpzTv1vnWxQwPGsHj6Ng2fK9aL9f6MZFw7ZgvW5284o/edit
 
 
 # Background & Motivation
