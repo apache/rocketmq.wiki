@@ -12,8 +12,8 @@
 
 Some messaging scenarios require light message queue to support a large number of topics, such as MQTT, AMQP protocol, their MQTT multi-level topic or AMQP lightweight queue can be set at will by users when sending and subscription message. Let's call them light message queue(LMQ) for now ,and the number of LMQ is very large, the original RocketMQ topic is resource-heavy, and it is difficult to support millions or more of LMQ.
 
-We are providing a new solution about for reliable and real-time message service for IoT devices and AMQP protocol users. We are addressing the issues about reliability, latency and availability.
-About the Apache RocketMQ project, we will build a new feature which enables largelager number of LMQ to support MQTT and AMQP functions.
+We are providing a new solution to assist building reliable and real-time message service for IoT devices and AMQP protocol users. We are addressing the issues in terms of reliability, latency and availability.
+About the Apache RocketMQ project, we will build a new feature which is capable of serving a larger number of LMQ, meeting requirement of MQTT and AMQP.
 
 
 # Goals
