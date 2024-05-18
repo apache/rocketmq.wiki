@@ -54,7 +54,7 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 | RIP-40 |[RocketMQ Play Book](https://shimo.im/docs/EXvRnkuM5joy8d0E) |yes|active|no|
 | RIP-41 |[RocketMQ E2E Test](https://github.com/apache/rocketmq/wiki/RIP-41-RocketMQ-E2E-Test) |yes|active|no|
 | RIP-42 |[Support Schema Registry](https://github.com/apache/rocketmq/wiki/RIP-42-Support-Schema-Registry) |yes|active|no|
-| RIP-43 |[Support Timing Messages with Arbitrary Time Delay](https://shimo.im/docs/gXqme9PKKpIeD7qo/read) |yes|active|yes|
+| RIP-43 |[Support Timing Messages with Arbitrary Time Delay](https://docs.google.com/document/d/1D6XWwY39p531c2aVi5HQll9iwzTUNT1haUFHqMoRkT0/edit) |yes|active|yes|
 | RIP-44 |[Support DLedger Controller](https://github.com/apache/rocketmq/wiki/RIP-44-Support-DLedger-Controller) |yes|active|yes|
 | RIP-45 |[RocketMQ Replicator 2.0](https://github.com/apache/rocketmq/wiki/RIP-45-RocketMQ-Replicator-2.0) |yes|active|no|
 | RIP-46 |[Observability Improvement for RocketMQ](https://github.com/apache/rocketmq/wiki/RIP-46-Observability-improvement-for-RocketMQ) |yes|active|yes|
