@@ -94,7 +94,7 @@ The following introduces relevant terms in Pop consumption:
 8. Revive：指 Pop 的状态合并过程，在 Pop Buffer 里面是 Buffer merge。当发现没有抵消的 CK 时，会给消息的重试次数 + 1，并根据退避策略计算 next invisible time。
 9. Pop Orderly：指 Pop 的顺序消费，对于同一个队列（不是一个 Pop Request）。如果第一次返回 ABC。
    a. 如果 ack 了 A，第二次请求会返回 BC / BCD。
-   b. 如果 ack 了 BC，在不携带 Handle 的情况下默认会消费阻塞。
+   b. 如果 ack 了 BC，在不携带 Handle 的情况下默认会消费阻塞，在不可见时间之后根据请求条数拿到 A，AB，ABC 
 10. Ack Orderly：提交顺序消息 ACK 的时候，可能有 rest count > 0 但长轮询挂起的情况，此时会再次 notify 长轮询以实现顺序消息的实时性。
 
 #### 2. Pop Consume Service
