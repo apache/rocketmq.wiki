@@ -1,4 +1,4 @@
-## RIP-69，Pop Consumption Improvement Based on RocksDB
+## RIP-73，Pop Consumption Improvement Based on RocksDB
 
 ##  Status
 
