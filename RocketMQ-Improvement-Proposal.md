@@ -78,4 +78,5 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-66| [Support KV(Rocksdb) Storage](https://github.com/apache/rocketmq/wiki/RIP-66-Support-KV(Rocksdb)-Storage)|Yes|active|no|
 |RIP-67| [jRaft-Controller Implemention](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9067-jRaft%E2%80%90Controller-Implemention)|Yes|active|no|
 |RIP-68| [RocketMQ ACL 2.0](https://github.com/apache/rocketmq/issues/7560)| Yes | active | Yes|
+|RIP-73| [Pop Consumption Improvement Based on RocksDB](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9073%5D-Pop-Consumption-Improvement-Based-on-RocksDB)| Yes | active | No|
 |RIP-74| [Flink-Connector-RocketMQ Dynamic Load Balancing](https://shimo.im/docs/RKAWMOEYgXfM88q8/read)| Yes | active | No|
