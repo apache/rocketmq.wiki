@@ -5,7 +5,7 @@
 - **Mailing List discussion:** dev@rocketmq.apache.org
 - **Pull Request:** [https://github.com/apache/rocketmq-flink/pull/126](https://github.com/apache/rocketmq-flink/pull/126)
 - **Test doc:** [https://shimo.im/docs/loqeMyDZKOCzr0qn](https://shimo.im/docs/loqeMyDZKOCzr0qn)
-- **Released:** no
+- **Released:** No
 
 ## Background & Motivation
 ### What do we need to do
