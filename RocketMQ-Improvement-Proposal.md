@@ -13,10 +13,7 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 4. Please update the RIP wiki page, and the index below, to reflect the current stage[accept, reject, active, inactive, waiting for owners] of the RIP after a vote. This acts as the permanent record indicating the result of the RIP (e.g., Accepted or Rejected). Also, report the result of the RIP vote to the voting thread on the mailing list so the conclusion is clear.
 
 5. Regarding the citation and description documentation for RIP, please directly use the public GitHub Wiki. Avoid using platforms like Shimo or other online documents to prevent situations where others may lack access permissions or be unable to open the links. For the GitHub Wiki link format, refer to:
-[**https://github.com/apache/rocketmq/wiki/RIP-Number-Title**]
-
-Example:
-https://github.com/apache/rocketmq/wiki/RIP-65-Tiered-Storage-Optimization
+[**https://github.com/apache/rocketmq/wiki/RIP-Number-Title**], for Example:https://github.com/apache/rocketmq/wiki/RIP-65-Tiered-Storage-Optimization.
 
 ### RIP List
 
