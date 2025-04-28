@@ -83,3 +83,4 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-70| [Optimizing Lock Mechanisms](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9070%5D-Optimizing-Lock-Mechanisms)| Yes | active | No|
 |RIP-73| [Pop Consumption Improvement Based on RocksDB](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9073%5D-Pop-Consumption-Improvement-Based-on-RocksDB)| Yes | active | No|
 |RIP-74| [Flink-Connector-RocketMQ Dynamic Load Balancing](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9074%5D-Flink%E2%80%90Connector%E2%80%90RocketMQ-Dynamic-Load-Balancing)| Yes | active | No|
+|RIP-77| [Deprecate and Remove ACL 1.0](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9077%5D-Deprecate-and-Remove-ACL-1.0)| InProgress | active | No|
