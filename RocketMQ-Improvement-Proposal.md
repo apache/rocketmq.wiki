@@ -85,4 +85,4 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-74| [Flink-Connector-RocketMQ Dynamic Load Balancing](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9074%5D-Flink%E2%80%90Connector%E2%80%90RocketMQ-Dynamic-Load-Balancing)| Yes | active | No|
 |RIP-77| [Deprecate and Remove ACL 1.0](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9077%5D-Deprecate-and-Remove-ACL-1.0)| yes | active | yes|
 |RIP-78| [Modernizing the RocketMQ Management UI with React and Ant Design](https://docs.google.com/document/d/1VWtonLh2uwQ1hU3rhYwUAhw2KNi803pZMW4KJkQFoYY/edit?usp=sharing)| Yes | active | No|
-|RIP-80| [Priority-Message](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9080-Priority%E2%80%90Message)| No | active | No|
+|RIP-80| [Priority-Message](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9080-Priority%E2%80%90Message)| pending | active | No|
