@@ -1,10 +1,10 @@
 # Status
 
-● Current State: Discussing
+- Current State: Discussing
 
-● Authors: imzs
+- Authors: imzs
 
-● Mailing List discussion: [dev@rocketmq.apache.org](mailto:dev@rocketmq.apache.org)
+- Mailing List discussion: [dev@rocketmq.apache.org](mailto:dev@rocketmq.apache.org)
 
 # Background & Motivation
 
@@ -12,11 +12,11 @@ Apache RocketMQ lacks a native message priority feature. Although this is not a 
 
 # What do we need to do
 
-● Will we add a new module? No.
+- Will we add a new module? No.
 
-● Will we add new APIs? Yes.
+- Will we add new APIs? Yes.
 
-● Will we add a new feature? Yes.
+- Will we add a new feature? Yes.
 
 # Why should we do that
 
@@ -24,19 +24,19 @@ To provide users with a more flexible and convenient way to handle message prior
 
 # Goals
 
-● Provide a native priority mechanism that's more user-friendly than current workarounds
+- Provide a native priority mechanism that's more user-friendly than current workarounds
 
-● Enable producers to set priority for individual messages based on business requirements
+- Enable producers to set priority for individual messages based on business requirements
 
-● Allow pop consumers to process higher priority messages before lower priority ones
+- Allow pop consumers to process higher priority messages before lower priority ones
 
 # Non-Goals
 
-● Supporting priority consumption for pull consumer
+- Supporting priority consumption for pull consumer
 
-● Guaranteeing absolute priority ordering in all scenarios
+- Guaranteeing absolute priority ordering in all scenarios
 
-● Global priority ordering across all brokers in the cluster
+- Global priority ordering across all brokers in the cluster
 
 # Changes
 
@@ -65,19 +65,25 @@ While lower priority messages may occasionally be processed before existing high
 
 ## Compatibility, Deprecation, and Migration Plan
 
-● re backward and forward compatibility taken into consideration? No
+- Are backward and forward compatibility taken into consideration? 
 
-● Are there deprecated APIs? No
+No
 
-● How do we do migration? No need
+- Are there deprecated APIs? 
 
-# Rejected Alternatives
+No
+
+- How do we do migration? 
+
+No need
+
+## Rejected Alternatives
 
 How do alternatives solve the issue you proposed?
 
 Current workarounds include topic splitting and manual resource allocation.
 
-# Pros and Cons of alternatives
+## Pros and Cons of alternatives
 
 Why should we reject above alternatives
 
