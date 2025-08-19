@@ -86,3 +86,4 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-77| [Deprecate and Remove ACL 1.0](https://github.com/apache/rocketmq/wiki/%5BRIP%E2%80%9077%5D-Deprecate-and-Remove-ACL-1.0)| yes | active | yes|
 |RIP-78| [Modernizing the RocketMQ Management UI with React and Ant Design](https://docs.google.com/document/d/1VWtonLh2uwQ1hU3rhYwUAhw2KNi803pZMW4KJkQFoYY/edit?usp=sharing)| Yes | active | No|
 |RIP-80| [Priority Message](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9080-Priority-Message)| pending | active | No|
+|RIP-82| [Implement Timer message, transaction message, and index based on RocksDB](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9082-Implement-Timer-message,-transaction-message,-and-index-based-on-RocksDB)| pending | active | No|
