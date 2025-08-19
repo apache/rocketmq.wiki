@@ -85,12 +85,12 @@ Chinese version:
 
 2.通过键值读写模型取代传统双队列匹配模型，精准匹配事务状态，降低状态检查的复杂度，代码逻辑更简洁且可维护性提升。
 
-<img width="1516" height="500" alt="image" src="https://github.com/user-attachments/assets/76b17e9a-3935-4c15-9cfe-4b9784cd5d0e" />
+<img width="1516" height="650" alt="image" src="https://github.com/user-attachments/assets/76b17e9a-3935-4c15-9cfe-4b9784cd5d0e" />
 
 
 3.基于键值模型天然适配索引数据读写，保留原有功能的同时新增分页查询能力，进一步简化实现逻辑并增强可维护性。
 
-<img width="1522" height="500" alt="image" src="https://github.com/user-attachments/assets/97359d49-5e5e-41fd-8930-ca90d20a8fdf" />
+<img width="1522" height="650" alt="image" src="https://github.com/user-attachments/assets/97359d49-5e5e-41fd-8930-ca90d20a8fdf" />
 
 
 ## Interface Design/Change
