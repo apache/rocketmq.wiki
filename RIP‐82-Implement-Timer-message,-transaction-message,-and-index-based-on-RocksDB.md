@@ -80,17 +80,17 @@ Chinese version:
 
 1.依托键值存储的高效特性，构建时间轴驱动机制，平铺定时消息索引，减少消息滚动过程中的重复计算与存储开销。
 
-<img width="1588" height="820" alt="image" src="https://github.com/user-attachments/assets/683c521c-989d-46a1-a72a-b17a353e2eb1" />
+<img width="1512" height="786" alt="image" src="https://github.com/user-attachments/assets/6cc6270c-60e8-4926-bd6f-4a2943373097" />
 
 
 2.通过键值读写模型取代传统双队列匹配模型，精准匹配事务状态，降低状态检查的复杂度，代码逻辑更简洁且可维护性提升。
 
-<img width="1124" height="1104" alt="image" src="https://github.com/user-attachments/assets/e442d042-7096-4086-803d-71663052b3bf" />
+<img width="1516" height="1128" alt="image" src="https://github.com/user-attachments/assets/76b17e9a-3935-4c15-9cfe-4b9784cd5d0e" />
 
 
 3.基于键值模型天然适配索引数据读写，保留原有功能的同时新增分页查询能力，进一步简化实现逻辑并增强可维护性。
 
-<img width="1488" height="950" alt="image" src="https://github.com/user-attachments/assets/35a9d6ad-7cdb-4cd7-822b-78774d8bcb63" />
+<img width="1522" height="942" alt="image" src="https://github.com/user-attachments/assets/97359d49-5e5e-41fd-8930-ca90d20a8fdf" />
 
 
 ## Interface Design/Change
