@@ -200,5 +200,3 @@ We will implement the proposed changes by 4 phases.
 + Admin tools for lite topic management
 + Metrics and monitoring integration
 + Documentation and examples
-
-# Rejected Alternatives
