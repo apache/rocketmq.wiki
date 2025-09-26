@@ -87,3 +87,4 @@ It is easy to start a RIP from sending proposals to dev mail lists. And the whol
 |RIP-78| [Modernizing the RocketMQ Management UI with React and Ant Design](https://docs.google.com/document/d/1VWtonLh2uwQ1hU3rhYwUAhw2KNi803pZMW4KJkQFoYY/edit?usp=sharing)| Yes | active | No|
 |RIP-80| [Priority Message](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9080-Priority-Message)| pending | active | No|
 |RIP-82| [Implement Timer message, transaction message, and index based on RocksDB](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9082-Implement-Timer-message,-transaction-message,-and-index-based-on-RocksDB)| yes| active | No|
+|RIP-83| [RIP-83 Lite Topic: A New Message Model](https://github.com/apache/rocketmq/wiki/RIP%E2%80%9083-Lite-Topic:-A-New-Message-Model)| pending| active | No|
