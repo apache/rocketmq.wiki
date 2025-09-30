@@ -1,3 +1,10 @@
+# Status
+
+- Current State: Discussing
+
+- Authors: imzs, f1amingo
+
+- Mailing List discussion: dev@rocketmq.apache.org
 # Background & Motivation
 ## What do we need to do
 - Will we add a new module? 
