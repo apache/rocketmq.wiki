@@ -4,7 +4,7 @@
 
 - Authors: imzs, zhouli11，f1amingo
 
-- Shepherds: zhouli11
+- Shepherds: linhill
 
 - Mailing List discussion: dev@rocketmq.apache.org
 # Background & Motivation
