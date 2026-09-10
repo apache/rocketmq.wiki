@@ -1,7 +1,7 @@
 # Status
 - Current State: Draft
 - Authors: zk-drizzle 
-- Shepherds: li zhou
+- Shepherds: zhouli11
 - Mailing List Discussion: dev@rocketmq.apache.org
 - Pull Request: #PR_NUMBER
 - Released: <released_version>
