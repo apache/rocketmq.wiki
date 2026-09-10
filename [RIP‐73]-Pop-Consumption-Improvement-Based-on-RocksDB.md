@@ -2,7 +2,7 @@
 
 ##  Status
 
-- Current State: Proposed
+- Current State: Shipped
 - Authors: [lizhimins](https://github.com/lizhimins) (mailto: [lizhimin@apache.org](mailto:lizhimin@apache.org))
 - Shepherds: [lollipopjin](https://github.com/lollipopjin), [fuyou001](https://github.com/fuyou001)
 - Mailing List Discussion: [dev@rocketmq.apache.org](mailto:dev@rocketmq.apache.org)
