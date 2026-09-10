@@ -4,6 +4,9 @@
 
 - Authors: imzs
 
+- Shepherds: zhouli11
+
+
 - Mailing List discussion: [dev@rocketmq.apache.org](mailto:dev@rocketmq.apache.org)
 
 # Background & Motivation
