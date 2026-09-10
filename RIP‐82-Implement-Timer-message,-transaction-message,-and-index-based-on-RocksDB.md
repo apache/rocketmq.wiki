@@ -1,5 +1,5 @@
 # Status
-- Current State: Draft
+- Current State: Shipped
 - Authors: zk-drizzle ,zhouli11
 - Shepherds: linhill
 - Mailing List Discussion: dev@rocketmq.apache.org
