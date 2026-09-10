@@ -2,9 +2,9 @@
 
 - Current State: Discussing
 
-- Authors: imzs
+- Authors: imzs,zhouli11
 
-- Shepherds: zhouli11
+- Shepherds:linhill
 
 
 - Mailing List discussion: [dev@rocketmq.apache.org](mailto:dev@rocketmq.apache.org)
