@@ -2,7 +2,9 @@
 
 - Current State: Discussing
 
-- Authors: imzs, f1amingo
+- Authors: imzs, zhouli11，f1amingo
+
+- Shepherds: zhouli11
 
 - Mailing List discussion: dev@rocketmq.apache.org
 # Background & Motivation
